@@ -1,0 +1,39 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "hello there", "good morning", "good evening"],
+      "responses": ["Hello! How can I help today?", "Hi — what can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "talk later"],
+      "responses": ["Goodbye — have a pleasant day.", "See you later!"]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["what are your hours", "opening hours", "when are you open", "business hours"],
+      "responses": ["Our support is available 9:00–18:00 Mon–Fri IST.", "We operate 9:00–18:00, Monday through Friday."]
+    },
+    {
+      "tag": "refund_policy",
+      "patterns": ["refund", "how do I get a refund", "return policy", "money back"],
+      "responses": ["You can request a refund within 30 days via your orders page. Would you like the refund link?"]
+    },
+    {
+      "tag": "billing_issue",
+      "patterns": ["charge", "billing", "invoice", "charged twice", "unauthorized charge"],
+      "responses": ["I'm sorry about the billing issue. Please share the order ID and last 4 digits of the card used, and we'll investigate."]
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": ["cancel order", "how to cancel", "i want to cancel my order", "cancel my subscription"],
+      "responses": ["To cancel, go to your Orders -> Cancel. Want me to send the cancellation steps?"]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["Sorry, I didn't catch that. Could you rephrase or choose: (1) Billing (2) Refund (3) Cancel (4) Hours"]
+    }
+  ]
+}
